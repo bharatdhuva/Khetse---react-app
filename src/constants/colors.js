@@ -1,0 +1,15 @@
+export default {
+  primary: '#0d631b',
+  primaryContainer: '#2e7d32',
+  secondary: '#7a5649',
+  background: '#f7fbf0',
+  surface: '#ffffff',
+  onBackground: '#181d17',
+  onSurface: '#181d17',
+  surfaceVariant: '#e0e4da',
+  onSurfaceVariant: '#40493d',
+  outline: '#707a6c',
+  outlineVariant: '#bfcaba',
+  error: '#ba1a1a',
+  white: '#ffffff',
+};

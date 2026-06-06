@@ -1,0 +1,224 @@
+﻿<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KhetSe - Farm to Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "primary-container": "#2e7d32",
+                    "tertiary": "#824600",
+                    "on-primary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffeee3",
+                    "on-background": "#181d17",
+                    "outline-variant": "#bfcaba",
+                    "outline": "#707a6c",
+                    "inverse-primary": "#88d982",
+                    "primary": "#0d631b",
+                    "secondary-fixed-dim": "#ebbcac",
+                    "secondary": "#7a5649",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#603f33",
+                    "on-surface-variant": "#40493d",
+                    "on-primary-container": "#cbffc2",
+                    "on-primary-fixed": "#002204",
+                    "tertiary-fixed-dim": "#ffb77a",
+                    "on-tertiary-fixed": "#2e1500",
+                    "surface-tint": "#1b6d24",
+                    "on-secondary-fixed": "#2e150b",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e5eadf",
+                    "on-surface": "#181d17",
+                    "secondary-fixed": "#ffdbcf",
+                    "surface": "#f7fbf0",
+                    "surface-variant": "#e0e4da",
+                    "secondary-container": "#fdcdbc",
+                    "surface-dim": "#d7dbd2",
+                    "inverse-surface": "#2d322b",
+                    "inverse-on-surface": "#eef2e8",
+                    "tertiary-fixed": "#ffdcc2",
+                    "background": "#f7fbf0",
+                    "on-secondary-container": "#795548",
+                    "surface-bright": "#f7fbf0",
+                    "surface-container": "#ebefe5",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e0e4da",
+                    "surface-container-low": "#f1f5eb",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#88d982",
+                    "tertiary-container": "#a55b00",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6d3a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "32px",
+                    "gutter": "16px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Montserrat"],
+                    "price-tag": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "price-tag": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .block-print-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            opacity: 0.05;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(247, 251, 240, 0) 0%, rgba(247, 251, 240, 1) 90%);
+        }
+
+        .mandala-pattern {
+            mask-image: radial-gradient(circle, black 0%, transparent 80%);
+            -webkit-mask-image: radial-gradient(circle, black 0%, transparent 80%);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden" data-mode="connect">
+<!-- Block Print Background Texture Layer -->
+<div class="fixed inset-0 pointer-events-none z-0 block-print-overlay"></div>
+<div class="fixed inset-0 pointer-events-none z-0 opacity-[0.02] flex items-center justify-center overflow-hidden">
+<svg class="w-[120%] h-[120%] mandala-pattern" preserveAspectRatio="none" viewBox="0 0 100 100">
+<pattern height="20" id="mandala" patternUnits="userSpaceOnUse" width="20" x="0" y="0">
+<circle class="text-secondary" cx="10" cy="10" fill="none" r="8" stroke="currentColor" stroke-width="0.1"></circle>
+<path class="text-secondary" d="M10 2 L10 18 M2 10 L18 10 M4.4 4.4 L15.6 15.6 M4.4 15.6 L15.6 4.4" stroke="currentColor" stroke-width="0.05"></path>
+</pattern>
+<rect fill="url(#mandala)" height="100" width="100"></rect>
+</svg>
+</div>
+<!-- Onboarding Canvas -->
+<main class="relative z-10 flex flex-col min-h-screen">
+<!-- Top Branding Anchor -->
+<header class="flex items-center justify-center pt-stack-lg pb-stack-md">
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1);">Sabzi M</h1>
+</header>
+<!-- Content Section -->
+<div class="flex-1 flex flex-col items-center">
+<!-- Hero Image Container (Asymmetric Layout) -->
+<div class="relative w-full max-w-4xl px-container-margin mt-stack-md">
+<div class="relative aspect-[4/5] md:aspect-[16/9] w-full rounded-xl overflow-hidden shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-500" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s;">
+<img class="w-full h-full object-cover" data-alt="A lush, high-resolution close-up of an Indian farmer's hands holding a rustic wicker basket overflowing with vibrant, sun-drenched organic vegetables like tomatoes, spinach, and carrots. The background is a soft-focus, golden-hour view of a verdant vegetable farm in rural India. The lighting is warm and natural, emphasizing the 'Soil to Soul' brand philosophy. The visual style is premium and organic, with a focus on harvest-day vitality and fresh, earthy textures." src="./onboarding_small_image_1.jpg">
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<!-- Floating Interaction Element -->
+<div class="absolute -bottom-4 -right-2 md:right-8 bg-surface-container-lowest p-stack-md rounded-xl shadow-xl flex items-center gap-stack-sm animate-float border border-surface-variant">
+<div class="bg-primary-fixed p-unit rounded-full">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;">100% Organic</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s;">Verified Farmers</p>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="w-full max-w-2xl px-container-margin mt-stack-lg text-center">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-stack-sm" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.4s;">
+                    Farm to Home, Freshly Picked.
+                </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed max-w-md mx-auto" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.5s;">
+                    Connecting you directly with local farmers for the freshest organic produce delivered to your doorstep.
+                </p>
+</div>
+</div>
+<!-- Action Footer -->
+<footer class="w-full px-container-margin py-stack-lg flex flex-col items-center gap-stack-md" style="opacity: 1; transform: translateY(0px); transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.6s;">
+<button class="w-full max-w-sm bg-primary text-on-primary font-label-md text-label-md py-4 rounded-full shadow-lg active:scale-95 transition-all duration-200 hover:bg-primary-container flex items-center justify-center gap-stack-sm group" onclick="handleGetStarted()">
+                Get Started
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">
+                Already have an account? <span class="text-primary font-bold">Log In</span>
+</button>
+<!-- Progress Indicator -->
+<div class="flex gap-2 mt-stack-md">
+<div class="h-1.5 w-8 bg-primary rounded-full"></div>
+<div class="h-1.5 w-1.5 bg-surface-variant rounded-full"></div>
+<div class="h-1.5 w-1.5 bg-surface-variant rounded-full"></div>
+</div>
+</footer>
+</main>
+<script>
+        function handleGetStarted() {
+            // Splash ripple effect or navigation logic
+            console.log("Onboarding initiated...");
+            
+            // Visual feedback for interaction
+            const btn = event.currentTarget;
+            btn.classList.add('opacity-80');
+            setTimeout(() => {
+                btn.classList.remove('opacity-80');
+                // In a real app: window.location.href = '/onboarding/step2';
+            }, 200);
+        }
+
+        // Lightweight entrance animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('h1, h2, p, .aspect-\\[4\\/5\\], footer');
+            elements.forEach((el, i) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = `all 0.6s cubic-bezier(0.22, 1, 0.36, 1) ${i * 0.1}s`;
+                
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 100);
+            });
+        });
+    </script>
+</body></html>

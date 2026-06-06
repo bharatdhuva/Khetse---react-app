@@ -1,0 +1,343 @@
+﻿<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KhetSe - Order Tracking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "primary-container": "#2e7d32",
+                    "tertiary": "#824600",
+                    "on-primary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffeee3",
+                    "on-background": "#181d17",
+                    "outline-variant": "#bfcaba",
+                    "outline": "#707a6c",
+                    "inverse-primary": "#88d982",
+                    "primary": "#0d631b",
+                    "secondary-fixed-dim": "#ebbcac",
+                    "secondary": "#7a5649",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#603f33",
+                    "on-surface-variant": "#40493d",
+                    "on-primary-container": "#cbffc2",
+                    "on-primary-fixed": "#002204",
+                    "tertiary-fixed-dim": "#ffb77a",
+                    "on-tertiary-fixed": "#2e1500",
+                    "surface-tint": "#1b6d24",
+                    "on-secondary-fixed": "#2e150b",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e5eadf",
+                    "on-surface": "#181d17",
+                    "secondary-fixed": "#ffdbcf",
+                    "surface": "#f7fbf0",
+                    "surface-variant": "#e0e4da",
+                    "secondary-container": "#fdcdbc",
+                    "surface-dim": "#d7dbd2",
+                    "inverse-surface": "#2d322b",
+                    "inverse-on-surface": "#eef2e8",
+                    "tertiary-fixed": "#ffdcc2",
+                    "background": "#f7fbf0",
+                    "on-secondary-container": "#795548",
+                    "surface-bright": "#f7fbf0",
+                    "surface-container": "#ebefe5",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e0e4da",
+                    "surface-container-low": "#f1f5eb",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#88d982",
+                    "tertiary-container": "#a55b00",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6d3a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "32px",
+                    "gutter": "16px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Montserrat"],
+                    "price-tag": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "price-tag": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-dot {
+            box-shadow: 0 0 0 4px rgba(13, 99, 27, 0.2);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0px rgba(13, 99, 27, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(13, 99, 27, 0); }
+            100% { box-shadow: 0 0 0 0px rgba(13, 99, 27, 0); }
+        }
+        .block-print-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d631b' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md block-print-overlay min-h-screen">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim shadow-sm flex items-center justify-between px-container-margin py-stack-sm h-16">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 p-2 hover:bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-display-lg text-headline-md text-primary dark:text-primary-fixed-dim">KhetSe</h1>
+</div>
+<div class="flex gap-2">
+<button class="material-symbols-outlined p-2 hover:bg-surface-container-high rounded-full text-on-surface-variant">help_outline</button>
+</div>
+</header>
+<main class="pt-20 pb-24 px-container-margin max-w-2xl mx-auto">
+<!-- Delivery Map Section -->
+<section class="relative h-[320px] rounded-xl overflow-hidden shadow-sm mb-stack-lg bg-surface-container">
+<div class="absolute inset-0 grayscale opacity-40">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist map of an urban Indian neighborhood with soft grey and muted green tones. The map shows simplified street layouts with a glowing green path connecting a farm icon to a house icon. The visual style is premium and modern, using subtle shadows and high contrast for clarity." data-location="New Delhi" src="./order_tracking_image_1.jpg">
+</div>
+<!-- Map Overlay UI -->
+<div class="absolute inset-0 flex flex-col justify-between p-stack-md pointer-events-none">
+<div class="flex justify-between items-start">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-full flex items-center gap-2 shadow-lg pointer-events-auto">
+<span class="w-3 h-3 bg-primary rounded-full active-dot"></span>
+<span class="font-label-md text-primary">Arjun is on his way</span>
+</div>
+</div>
+<div class="flex justify-between items-end mb-4">
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-lg flex items-center gap-3 pointer-events-auto">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed-variant">agriculture</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-wider text-outline">From</p>
+<p class="font-label-md text-on-surface">Jindal Organic Farm</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-lg flex items-center gap-3 pointer-events-auto">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant">home</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-wider text-outline">To</p>
+<p class="font-label-md text-on-surface">Home</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Status Timeline -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-lg shadow-[0_4px_20px_rgba(0,0,0,0.04)] mb-stack-lg relative overflow-hidden">
+<div class="flex justify-between items-center mb-stack-lg">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Arriving in 15 mins</h2>
+<p class="text-on-surface-variant font-label-md">Expected at 8:45 AM</p>
+</div>
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-[28px]">local_shipping</span>
+</div>
+</div>
+<!-- Vertical Timeline -->
+<div class="space-y-6 relative">
+<!-- Line -->
+<div class="absolute left-[11px] top-2 bottom-2 w-[2px] bg-surface-variant"></div>
+<div class="absolute left-[11px] top-2 h-[75%] w-[2px] bg-primary"></div>
+<!-- Step 1: Completed -->
+<div class="flex gap-4 relative">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-white text-[16px]">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-on-surface">Order Placed</p>
+<p class="text-xs text-on-surface-variant">Today, 6:30 AM</p>
+</div>
+</div>
+<!-- Step 2: Completed -->
+<div class="flex gap-4 relative">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-white text-[16px]">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-on-surface">Freshly Harvested</p>
+<p class="text-xs text-on-surface-variant">Today, 7:15 AM</p>
+</div>
+</div>
+<!-- Step 3: Current -->
+<div class="flex gap-4 relative">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 active-dot">
+<span class="material-symbols-outlined text-white text-[16px]">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-primary font-bold">Out for Delivery</p>
+<p class="text-xs text-primary/70">Arrived at hub at 8:10 AM</p>
+</div>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex gap-4 relative">
+<div class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center z-10"></div>
+<div class="flex-1">
+<p class="font-label-md text-outline">Arriving</p>
+<p class="text-xs text-outline-variant">Expected soon</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Delivery Partner Card -->
+<section class="bg-primary-fixed p-4 rounded-xl mb-stack-lg flex items-center gap-4">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-white">
+<img class="w-full h-full object-cover" data-alt="A friendly, smiling Indian delivery partner in a clean green polo shirt, wearing a motorcycle helmet nearby. He has a warm and professional expression. The background is a soft-focus urban street during early morning golden hour, maintaining a fresh and organic brand feel." src="./order_tracking_image_2.jpg">
+</div>
+<div class="flex-1">
+<p class="text-xs text-on-primary-fixed-variant uppercase font-bold tracking-widest">Delivery Partner</p>
+<h3 class="font-headline-md text-on-primary-fixed">Arjun Sharma</h3>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-primary">star</span>
+<span class="text-sm font-label-md text-on-primary-fixed">4.9 ΓÇó 200+ deliveries</span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-primary">call</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-primary">chat_bubble</span>
+</button>
+</div>
+</section>
+<!-- Order Summary -->
+<section class="mb-stack-lg">
+<div class="flex justify-between items-end mb-stack-md">
+<h3 class="font-headline-md text-on-surface">Order Summary</h3>
+<p class="text-on-surface-variant text-sm">Order #KHET-9921</p>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-white shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A high-resolution, close-up photograph of vibrant, dewy red carrots with lush green tops. The carrots are resting on a rustic wooden surface with soft, directional natural sunlight highlighting the organic texture and soil particles. The mood is fresh and harvest-day vital." src="./order_tracking_image_3.jpg">
+</div>
+<div class="flex-1">
+<h4 class="font-label-md text-on-surface">Organic Red Carrots</h4>
+<p class="text-xs text-on-surface-variant">500g ΓÇó Farm Fresh</p>
+</div>
+<p class="font-price-tag text-on-surface">Γé╣45</p>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-white shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A bunch of fresh, vibrant green spinach leaves with visible water droplets, suggesting they were just harvested. The background is a clean, slightly out-of-focus garden setting. The lighting is bright and airy, reinforcing a sense of healthy, organic produce in a light-mode UI." src="./order_tracking_image_4.jpg">
+</div>
+<div class="flex-1">
+<h4 class="font-label-md text-on-surface">Baby Spinach</h4>
+<p class="text-xs text-on-surface-variant">250g ΓÇó Soil-to-Soul</p>
+</div>
+<p class="font-price-tag text-on-surface">Γé╣32</p>
+</div>
+</div>
+<!-- Totals -->
+<div class="mt-stack-md pt-stack-md border-t border-outline-variant space-y-1">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Item Total</span>
+<span class="text-on-surface">Γé╣77</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Delivery Fee</span>
+<span class="text-primary font-bold">FREE</span>
+</div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-headline-md text-on-surface">Total Paid</span>
+<span class="font-price-tag text-headline-md text-tertiary">Γé╣77</span>
+</div>
+</div>
+</section>
+<!-- Help Button -->
+<button class="w-full py-4 border-2 border-primary rounded-full text-primary font-label-md flex items-center justify-center gap-2 hover:bg-primary-fixed/20 transition-colors mb-stack-lg">
+<span class="material-symbols-outlined">support_agent</span>
+            Need help with your order?
+        </button>
+</main>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface dark:bg-surface-container-lowest shadow-[0_-2px_10px_rgba(0,0,0,0.04)] flex justify-around items-center h-16 px-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-md text-xs">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-label-md text-xs">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 scale-105" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-xs">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for the map tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const mapContainer = document.querySelector('section.relative.h-\\[320px\\]');
+            
+            mapContainer.addEventListener('mousemove', (e) => {
+                const { left, top, width, height } = mapContainer.getBoundingClientRect();
+                const x = (e.clientX - left) / width;
+                const y = (e.clientY - top) / height;
+                
+                const img = mapContainer.querySelector('img');
+                img.style.transform = `scale(1.1) translate(${(x - 0.5) * 10}px, ${(y - 0.5) * 10}px)`;
+                img.style.transition = 'transform 0.1s ease-out';
+            });
+
+            mapContainer.addEventListener('mouseleave', () => {
+                const img = mapContainer.querySelector('img');
+                img.style.transform = `scale(1) translate(0, 0)`;
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KhetSe - My Harvest Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "primary-container": "#2e7d32",
+                    "tertiary": "#824600",
+                    "on-primary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffeee3",
+                    "on-background": "#181d17",
+                    "outline-variant": "#bfcaba",
+                    "outline": "#707a6c",
+                    "inverse-primary": "#88d982",
+                    "primary": "#0d631b",
+                    "secondary-fixed-dim": "#ebbcac",
+                    "secondary": "#7a5649",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#603f33",
+                    "on-surface-variant": "#40493d",
+                    "on-primary-container": "#cbffc2",
+                    "on-primary-fixed": "#002204",
+                    "tertiary-fixed-dim": "#ffb77a",
+                    "on-tertiary-fixed": "#2e1500",
+                    "surface-tint": "#1b6d24",
+                    "on-secondary-fixed": "#2e150b",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e5eadf",
+                    "on-surface": "#181d17",
+                    "secondary-fixed": "#ffdbcf",
+                    "surface": "#f7fbf0",
+                    "surface-variant": "#e0e4da",
+                    "secondary-container": "#fdcdbc",
+                    "surface-dim": "#d7dbd2",
+                    "inverse-surface": "#2d322b",
+                    "inverse-on-surface": "#eef2e8",
+                    "tertiary-fixed": "#ffdcc2",
+                    "background": "#f7fbf0",
+                    "on-secondary-container": "#795548",
+                    "surface-bright": "#f7fbf0",
+                    "surface-container": "#ebefe5",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e0e4da",
+                    "surface-container-low": "#f1f5eb",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#88d982",
+                    "tertiary-container": "#a55b00",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6d3a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "32px",
+                    "gutter": "16px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Montserrat"],
+                    "price-tag": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "price-tag": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f7fbf0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 10h10v10H10z' fill='%231b6d24' fill-opacity='0.02'/%3E%3C/svg%3E");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scroll-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .texture-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5c2.76 0 5 2.24 5 5s-2.24 5-5 5-5-2.24-5-5 2.24-5 5-5zm0 2c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z' fill='%231b6d24' fill-opacity='0.03'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface antialiased scroll-hide">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim shadow-sm flex items-center justify-between px-container-margin py-stack-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-md text-[10px] leading-tight text-on-surface-variant uppercase tracking-wider">Delivery To</span>
+<span class="font-label-md text-label-md text-primary">Home, Green Park</span>
+</div>
+</div>
+<h1 class="font-display-lg text-headline-md text-primary dark:text-primary-fixed-dim absolute left-1/2 -translate-x-1/2">KhetSe</h1>
+<button class="hover:bg-surface-container-high p-2 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+</header>
+<main class="pt-20 pb-32 px-container-margin max-w-2xl mx-auto">
+<!-- Section Header -->
+<div class="mb-stack-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Your Harvest Basket</h2>
+<p class="font-body-md text-on-surface-variant">Review your farm-fresh selections</p>
+</div>
+<!-- Cart Items List -->
+<div class="space-y-stack-md mb-stack-lg">
+<!-- Item 1: Organic Tomatoes -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-sm group">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-variant flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up of vibrant, vine-ripened organic red tomatoes still covered in morning dew, resting in a rustic wooden basket. The lighting is soft, golden hour sun, emphasizing the fresh, organic texture of the skins. The background is a blurred farm setting with lush green foliage, maintaining the brand's earthy and premium aesthetic." src="./cart_image_1.jpg">
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-md text-body-lg text-on-surface">Organic Tomatoes</h3>
+<p class="font-label-md text-on-surface-variant">500g</p>
+<span class="font-price-tag text-tertiary">Γé╣45</span>
+</div>
+<div class="flex items-center bg-surface-container rounded-full px-2 py-1 shadow-inner">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">remove</span></button>
+<span class="w-8 text-center font-label-md">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">add</span></button>
+</div>
+</div>
+<!-- Item 2: Baby Spinach -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-sm">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-variant flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A bunch of vibrant, deep green baby spinach leaves artfully arranged on a clean white linen surface. Tiny water droplets sparkle on the leaves, suggesting they have just been harvested. The scene is illuminated by bright, clean morning light, creating a fresh and healthy mood that aligns with organic minimalist values." src="./cart_image_2.jpg">
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-md text-body-lg text-on-surface">Baby Spinach</h3>
+<p class="font-label-md text-on-surface-variant">250g</p>
+<span class="font-price-tag text-tertiary">Γé╣30</span>
+</div>
+<div class="flex items-center bg-surface-container rounded-full px-2 py-1 shadow-inner">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">remove</span></button>
+<span class="w-8 text-center font-label-md">2</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">add</span></button>
+</div>
+</div>
+<!-- Item 3: Farm Fresh Milk -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-sm">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-variant flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A vintage glass bottle filled with pure, creamy white milk, standing on a distressed wooden table in a sun-drenched rural kitchen. The lighting is warm and inviting, casting soft shadows. In the background, a hint of a green pasture is visible through a window, reinforcing the direct 'soil to soul' farm connection." src="./cart_image_3.jpg">
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-md text-body-lg text-on-surface">Farm Fresh Milk</h3>
+<p class="font-label-md text-on-surface-variant">1 Litre</p>
+<span class="font-price-tag text-tertiary">Γé╣65</span>
+</div>
+<div class="flex items-center bg-surface-container rounded-full px-2 py-1 shadow-inner">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">remove</span></button>
+<span class="w-8 text-center font-label-md">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined text-lg">add</span></button>
+</div>
+</div>
+</div>
+<!-- Coupon Section -->
+<div class="bg-secondary-container/30 border-2 border-dashed border-secondary-container rounded-xl p-4 mb-stack-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-secondary-container">confirmation_number</span>
+<div>
+<p class="font-label-md text-on-secondary-container">Khet10 applied!</p>
+<p class="text-xs text-secondary italic">Saving Γé╣17 on this harvest</p>
+</div>
+</div>
+<button class="font-label-md text-primary px-3 py-1 bg-white rounded-full shadow-sm hover:bg-surface-container-high transition-colors">Change</button>
+</div>
+<!-- Delivery Slot Selection -->
+<div class="mb-stack-lg">
+<h3 class="font-headline-md text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined">schedule</span>
+                Delivery Slot
+            </h3>
+<div class="grid grid-cols-2 gap-stack-md">
+<label class="relative block cursor-pointer group">
+<input checked="" class="peer sr-only" name="slot" type="radio">
+<div class="p-4 rounded-xl border-2 border-outline-variant bg-surface-container-low peer-checked:border-primary peer-checked:bg-primary-container/10 transition-all">
+<p class="font-label-md text-on-surface-variant peer-checked:text-primary">Morning</p>
+<p class="font-body-md text-on-surface font-bold">7 AM - 9 AM</p>
+</div>
+</label>
+<label class="relative block cursor-pointer group">
+<input class="peer sr-only" name="slot" type="radio">
+<div class="p-4 rounded-xl border-2 border-outline-variant bg-surface-container-low peer-checked:border-primary peer-checked:bg-primary-container/10 transition-all">
+<p class="font-label-md text-on-surface-variant peer-checked:text-primary">Evening</p>
+<p class="font-body-md text-on-surface font-bold">5 PM - 7 PM</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Bill Details -->
+<div class="bg-surface-container-high rounded-2xl p-6 mb-stack-lg space-y-3">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body-md">Basket Subtotal</span>
+<span class="font-price-tag">Γé╣170</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body-md">Delivery Fee</span>
+<span class="font-price-tag">Γé╣25</span>
+</div>
+<div class="flex justify-between items-center text-primary">
+<span class="font-body-md">Coupon (Khet10)</span>
+<span class="font-price-tag">-Γé╣17</span>
+</div>
+<div class="pt-3 border-t border-outline-variant flex justify-between items-center">
+<span class="font-headline-md text-on-surface">Total Payable</span>
+<span class="text-2xl font-bold font-price-tag text-on-surface">Γé╣178</span>
+</div>
+</div>
+<!-- Call to Action -->
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-full font-headline-md shadow-lg active:scale-95 transition-all duration-150 flex items-center justify-center gap-2">
+            Proceed to Pay
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface dark:bg-surface-container-lowest shadow-[0_-2px_10px_rgba(0,0,0,0.04)] flex justify-around items-center h-16 px-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-md text-label-md">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-full px-4 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-label-md text-label-md">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+<script>
+        // Simple micro-interaction for item counters
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const icon = this.querySelector('.material-symbols-outlined');
+                if (icon && (icon.innerText === 'add' || icon.innerText === 'remove')) {
+                    const span = this.parentElement.querySelector('span:not(.material-symbols-outlined)');
+                    let val = parseInt(span.innerText);
+                    if (icon.innerText === 'add') val++;
+                    else if (val > 0) val--;
+                    span.innerText = val;
+                }
+            });
+        });
+    </script>
+</body></html>

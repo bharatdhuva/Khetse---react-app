@@ -1,0 +1,6 @@
+# EAS Build ignore file (reduces upload size and time)
+raw_assets/
+.git/
+node_modules/
+.expo/
+.npmrc

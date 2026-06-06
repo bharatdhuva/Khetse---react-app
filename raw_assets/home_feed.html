@@ -1,0 +1,386 @@
+﻿<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KhetSe - Fresh From Soil to Soul</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "primary-container": "#2e7d32",
+                    "tertiary": "#824600",
+                    "on-primary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffeee3",
+                    "on-background": "#181d17",
+                    "outline-variant": "#bfcaba",
+                    "outline": "#707a6c",
+                    "inverse-primary": "#88d982",
+                    "primary": "#0d631b",
+                    "secondary-fixed-dim": "#ebbcac",
+                    "secondary": "#7a5649",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#603f33",
+                    "on-surface-variant": "#40493d",
+                    "on-primary-container": "#cbffc2",
+                    "on-primary-fixed": "#002204",
+                    "tertiary-fixed-dim": "#ffb77a",
+                    "on-tertiary-fixed": "#2e1500",
+                    "surface-tint": "#1b6d24",
+                    "on-secondary-fixed": "#2e150b",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e5eadf",
+                    "on-surface": "#181d17",
+                    "secondary-fixed": "#ffdbcf",
+                    "surface": "#f7fbf0",
+                    "surface-variant": "#e0e4da",
+                    "secondary-container": "#fdcdbc",
+                    "surface-dim": "#d7dbd2",
+                    "inverse-surface": "#2d322b",
+                    "inverse-on-surface": "#eef2e8",
+                    "tertiary-fixed": "#ffdcc2",
+                    "background": "#f7fbf0",
+                    "on-secondary-container": "#795548",
+                    "surface-bright": "#f7fbf0",
+                    "surface-container": "#ebefe5",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e0e4da",
+                    "surface-container-low": "#f1f5eb",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#88d982",
+                    "tertiary-container": "#a55b00",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6d3a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "32px",
+                    "gutter": "16px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Montserrat"],
+                    "price-tag": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "price-tag": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #f7fbf0;
+            background-image: url("https://www.transparenttextures.com/patterns/pinstriped-suit.png");
+            background-repeat: repeat;
+            -webkit-font-smoothing: antialiased;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .custom-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .mandal-texture {
+            opacity: 0.03;
+            background-image: radial-gradient(#0d631b 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim shadow-sm flex items-center justify-between px-container-margin py-stack-sm w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-md text-[10px] text-on-surface-variant leading-none uppercase tracking-wider">Deliver to</span>
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">Indiranagar, Bangalore <span class="material-symbols-outlined text-sm">expand_more</span></span>
+</div>
+</div>
+<h1 class="font-display-lg text-headline-md text-primary dark:text-primary-fixed-dim absolute left-1/2 -translate-x-1/2">KhetSe</h1>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<main class="mt-20 px-container-margin space-y-stack-lg">
+<!-- Search Bar (Sub-header) -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full h-12 pl-12 pr-4 rounded-xl border-none bg-surface-container-low focus:ring-2 focus:ring-primary/20 font-body-md transition-all shadow-sm" placeholder="Search for fresh harvest..." type="text">
+</div>
+<!-- Categories Section -->
+<section class="space-y-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Browse Farm</h2>
+</div>
+<div class="flex overflow-x-auto gap-4 custom-scrollbar pb-2">
+<!-- Vegetable Category -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-20 h-20 rounded-2xl bg-primary-container/10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+<img alt="Fresh Vegetables" class="w-14 h-14 object-contain" data-alt="High-resolution studio photograph of a vibrant mix of fresh organic vegetables including leafy spinach, crisp carrots, and bright bell peppers. The composition is clean and minimalist with a soft off-white background and gentle warm lighting, evoking a sense of harvest-day vitality in a premium organic market style." src="./home_feed_image_1.jpg">
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Vegetables</span>
+</div>
+<!-- Fruits Category -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-20 h-20 rounded-2xl bg-secondary-container/10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+<img alt="Fruits" class="w-14 h-14 object-contain" data-alt="Exquisite arrangement of tropical fruits such as Alphonso mangoes and pomegranates. The lighting is bright and natural, highlighting the textures and vibrant colors of the fruit. The aesthetic is clean and modern, following a high-end food photography style consistent with a premium wellness brand." src="./home_feed_image_2.jpg">
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Fruits</span>
+</div>
+<!-- Dairy Category -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-20 h-20 rounded-2xl bg-tertiary-container/10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+<img alt="Dairy" class="w-14 h-14 object-contain" data-alt="A vintage glass bottle of fresh organic A2 cow milk with condensation on the surface, set against a warm wooden background. The lighting is soft and golden, suggesting a rustic yet clean farm setting. The visual tone is trustworthy, wholesome, and premium, emphasizing purity and heritage." src="./home_feed_image_3.jpg">
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Organic Dairy</span>
+</div>
+<!-- Grains Category -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-20 h-20 rounded-2xl bg-primary-container/10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+<img alt="Grains" class="w-14 h-14 object-contain" data-alt="Close-up of high-quality organic whole grains and lentils in traditional jute packaging. The lighting is warm and earthy, showcasing the natural textures of the grains. The style is modern-organic minimalism, grounding the digital product in traditional Indian agricultural craft." src="./home_feed_image_4.jpg">
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Grains</span>
+</div>
+</div>
+</section>
+<!-- Featured Section: Today's Harvest -->
+<section class="space-y-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Today's Harvest</h2>
+<button class="text-primary font-label-md text-label-md hover:underline">View All</button>
+</div>
+<div class="flex overflow-x-auto gap-gutter custom-scrollbar snap-x snap-mandatory">
+<!-- Promo Card 1 -->
+<div class="flex-shrink-0 w-[85%] sm:w-[320px] rounded-2xl overflow-hidden relative snap-start shadow-lg bg-primary-container">
+<div class="absolute inset-0 mandal-texture"></div>
+<div class="p-6 relative z-10 text-on-primary-container">
+<span class="font-label-md text-[12px] uppercase tracking-widest bg-white/20 px-2 py-1 rounded">Daily Special</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mt-2">The Mango Festival</h3>
+<p class="font-body-md opacity-90 mt-1">Farm-fresh Devgad Alphonso</p>
+<button class="mt-4 bg-surface text-primary px-6 py-2 rounded-full font-label-md active:scale-95 transition-transform">Explore</button>
+</div>
+<img alt="Mangoes" class="absolute bottom-0 right-0 w-32 h-32 object-contain translate-y-4 translate-x-4 drop-shadow-2xl" data-alt="Professional studio shot of luscious, bright orange Devgad Alphonso mangoes with green leaves attached. The fruit looks succulent and perfectly ripe. The background is a soft, warm cream color with elegant lighting that accentuates the curves of the mangoes, maintaining a premium organic feel." src="./home_feed_image_5.jpg">
+</div>
+<!-- Promo Card 2 -->
+<div class="flex-shrink-0 w-[85%] sm:w-[320px] rounded-2xl overflow-hidden relative snap-start shadow-lg bg-tertiary">
+<div class="absolute inset-0 mandal-texture opacity-10"></div>
+<div class="p-6 relative z-10 text-on-tertiary-container">
+<span class="font-label-md text-[12px] uppercase tracking-widest bg-white/20 px-2 py-1 rounded">Flash Sale</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mt-2">Organic Honey</h3>
+<p class="font-body-md opacity-90 mt-1">Straight from Himalayan Hives</p>
+<button class="mt-4 bg-tertiary-fixed text-on-tertiary-fixed px-6 py-2 rounded-full font-label-md active:scale-95 transition-transform">Get it Now</button>
+</div>
+<img alt="Honey" class="absolute bottom-0 right-0 w-32 h-32 object-contain translate-y-4 translate-x-4 drop-shadow-2xl" data-alt="A premium glass jar of golden honey with a wooden dipper, set against a backdrop of sun-drenched wildflowers. The lighting is atmospheric and golden-hour inspired, creating a warm, organic, and trustworthy aesthetic that highlights the purity of the natural honey." src="./home_feed_image_6.jpg">
+</div>
+</div>
+</section>
+<!-- Product Grid Section -->
+<section class="space-y-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Fresh For You</h2>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-outline-variant"><span class="material-symbols-outlined text-sm">filter_list</span></button>
+</div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Spinach Card -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of vibrant, dew-covered organic spinach leaves. The green is deep and healthy, lit by natural morning light which creates tiny glints on the water droplets. The background is a soft-focus blur of a farm field, reinforcing the fresh-picked harvest aesthetic." src="./home_feed_image_7.jpg">
+<div class="absolute top-2 left-2 bg-primary/90 text-white text-[10px] px-2 py-1 rounded-full font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> Picked 4h ago
+                        </div>
+<button class="absolute bottom-2 right-2 w-8 h-8 rounded-full bg-surface/90 text-primary shadow-sm flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-3 space-y-1">
+<h3 class="font-label-md text-on-surface truncate">Organic Palak (Spinach)</h3>
+<p class="font-body-md text-outline text-xs">250g Bunch</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-price-tag text-price-tag text-on-surface">Γé╣32</span>
+<button class="bg-primary text-white w-8 h-8 rounded-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tomatoes Card -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A cluster of ripe, glossy red vine tomatoes on a rustic wooden surface. The tomatoes are deep red and plump, indicating peak ripeness. Soft side-lighting highlights the texture of the skin. The overall look is premium, clean, and appetizing, fitting a modern farm-to-table brand." src="./home_feed_image_8.jpg">
+<div class="absolute top-2 left-2 bg-primary/90 text-white text-[10px] px-2 py-1 rounded-full font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> Picked 6h ago
+                        </div>
+<button class="absolute bottom-2 right-2 w-8 h-8 rounded-full bg-surface/90 text-outline-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-3 space-y-1">
+<h3 class="font-label-md text-on-surface truncate">Country Tomatoes</h3>
+<p class="font-body-md text-outline text-xs">500g</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-price-tag text-price-tag text-on-surface">Γé╣45</span>
+<button class="bg-primary text-white w-8 h-8 rounded-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Milk Card -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A chilled glass bottle of thick A2 cow milk sitting on a stone counter. The bottle is slightly frosted, and the milk looks rich and creamy. Minimalist composition with neutral earth tones and high-key lighting to emphasize cleanliness and premium quality." src="./home_feed_image_9.jpg">
+<div class="absolute top-2 left-2 bg-secondary text-white text-[10px] px-2 py-1 rounded-full font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">verified</span> Lab Tested
+                        </div>
+</div>
+<div class="p-3 space-y-1">
+<h3 class="font-label-md text-on-surface truncate">Desi A2 Cow Milk</h3>
+<p class="font-body-md text-outline text-xs">1 Litre Bottle</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-price-tag text-price-tag text-on-surface">Γé╣98</span>
+<button class="bg-primary text-white w-8 h-8 rounded-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Mango Card -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
+<div class="relative h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Top-down view of vibrant golden Alphonso mangoes nestled in a bed of hay within a wooden crate. The lighting is warm and evocative of an Indian summer. The image captures the authentic heritage and premium harvest-day quality of the KhetSe brand." src="./home_feed_image_10.jpg">
+<div class="absolute top-2 left-2 bg-tertiary text-white text-[10px] px-2 py-1 rounded-full font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">local_fire_department</span> Best Seller
+                        </div>
+</div>
+<div class="p-3 space-y-1">
+<h3 class="font-label-md text-on-surface truncate">Ratnagiri Alphonso</h3>
+<p class="font-body-md text-outline text-xs">2 Units (Medium)</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-price-tag text-price-tag text-on-surface">Γé╣249</span>
+<button class="bg-primary text-white w-8 h-8 rounded-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshness Promise Section (Bento style) -->
+<section class="bg-white/50 backdrop-blur-sm rounded-3xl p-6 border border-primary/10 mb-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h4 class="font-label-md text-on-surface">100% Organic</h4>
+<p class="text-xs text-outline">Certified soil-to-soul process</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div>
+<h4 class="font-label-md text-on-surface">Harvest Delivery</h4>
+<p class="text-xs text-outline">Same day harvest-to-home</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<h4 class="font-label-md text-on-surface">Direct from Farmer</h4>
+<p class="text-xs text-outline">Support local rural heritage</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface dark:bg-surface-container-lowest shadow-[0_-2px_10px_rgba(0,0,0,0.04)] flex justify-around items-center h-16 w-full px-2 pb-safe">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-full px-4 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<!-- Categories -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-label-md text-label-md">Categories</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-90 transition-transform duration-200 relative" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-label-md text-label-md">Cart</span>
+<span class="absolute top-0 right-3 bg-tertiary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+<script>
+        // Simple micro-interaction for scroll fade in
+        const observerOptions = {
+            threshold: 0.1
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
